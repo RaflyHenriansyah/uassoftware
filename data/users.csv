@@ -1,0 +1,5 @@
+username,password,status
+admin,admin123,valid
+user1,pass123,valid
+locked_out_user,pass123,invalid
+wrong_user,wrong_pass,invalid
